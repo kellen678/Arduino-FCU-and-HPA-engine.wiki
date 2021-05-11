@@ -6,5 +6,5 @@ https://www.amazon.com/DSD-TECH-Bluetooth-iBeacon-Arduino/dp/B06WGZB2N4/ref=sr_1
 https://www.amazon.com/gp/product/B00MF70BPU/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
 4. 12v solenoid air valve 
 https://www.amazon.com/gp/product/B00ON8XFSO/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
-5. Air Line + fittings
+5. Air Line + air fittings
 https://www.amazon.com/gp/product/B08RRMK1XZ/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
