@@ -7,4 +7,3 @@ All credit goes to Kuba-t1000 for the HPA engine.
 If You want the STL files I will provide them on the main page.
 https://github.com/kellen678/Arduino-FCU-and-HPA-engine
 
-I did not print the O-ring STL in my gun as I found it did not work for me but it may for you.
