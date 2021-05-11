@@ -1,5 +1,7 @@
 To make the HPA engine you will need to have or have access to a 3d printer, you can also talk to me and as I may be able to hook you up.
 
 So you should will want to visit
-http://kubat1000.com/minigun/index.phpakcja=tutorials_airsoft_aeg_to_hpa_conversion_mod_drop_in_gearbox_specification
-All credit goes to Kuba for the HPA engine. 
+http://kuba-t1000.com/minigun/index.php?akcja=tutorials_airsoft_aeg_to_hpa_conversion_mod_step_2
+All credit goes to Kuba-t1000 for the HPA engine. 
+
+If You want the STL files I will provide them on the main page.
