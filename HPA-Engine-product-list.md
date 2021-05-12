@@ -25,4 +25,6 @@ https://www.amazon.com/DSD-TECH-Bluetooth-iBeacon-Arduino/dp/B06WGZB2N4/ref=sr_1
 https://www.amazon.com/Pieces-TIP120-Power-Darlington-Transistors/dp/B00NAY1IBS/ref=sr_1_4?dchild=1&keywords=tip120&qid=1620834488&sr=8-4
 6. Resistors 
 https://www.amazon.com/Cutequeen-Values-Compliant-Resistor-25pcs/dp/B016NXK6QK/ref=sr_1_4?dchild=1&keywords=resistors&qid=1620834560&sr=8-4 
+7. 30 gauge wire
+https://www.amazon.com/StrivedayTM-Flexible-Silicone-electronic-electrics/dp/B01KQ2JNLI/ref=sr_1_1_sspa?dchild=1&keywords=wire&qid=1620836781&sr=8-1-spons&psc=1&smid=ANPVYBWUHNHQ2&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEzU0xJNThGTlBGMFVCJmVuY3J5cHRlZElkPUEwMDE1NDI3MVhINzJCTldHNVYyTiZlbmNyeXB0ZWRBZElkPUEwNzUzNzU4MUFVNEdNVVhDTkpTMyZ3aWRnZXROYW1lPXNwX2F0ZiZhY3Rpb249Y2xpY2tSZWRpcmVjdCZkb05vdExvZ0NsaWNrPXRydWU=
 ***
